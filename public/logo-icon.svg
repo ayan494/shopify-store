@@ -1,0 +1,14 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="orenza-icon-title">
+  <title id="orenza-icon-title">Orenza icon logo</title>
+  <defs>
+    <linearGradient id="orenza-gold" x1="104" y1="74" x2="408" y2="438" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F4D77A"/>
+      <stop offset="0.45" stop-color="#C9A227"/>
+      <stop offset="1" stop-color="#8B6B16"/>
+    </linearGradient>
+  </defs>
+  <path d="M256 42C379.4 42 470 132.6 470 256C470 379.4 379.4 470 256 470C132.6 470 42 379.4 42 256C42 132.6 132.6 42 256 42ZM256 88C158.5 88 88 158.5 88 256C88 353.5 158.5 424 256 424C353.5 424 424 353.5 424 256C424 158.5 353.5 88 256 88Z" fill="#050505"/>
+  <path d="M256 111C340.5 111 401 171.5 401 256C401 340.5 340.5 401 256 401C171.5 401 111 340.5 111 256C111 171.5 171.5 111 256 111ZM256 146C191.1 146 146 191.1 146 256C146 320.9 191.1 366 256 366C320.9 366 366 320.9 366 256C366 191.1 320.9 146 256 146Z" fill="url(#orenza-gold)"/>
+  <path d="M256 177C301.9 177 335 210.1 335 256C335 301.9 301.9 335 256 335C210.1 335 177 301.9 177 256C177 210.1 210.1 177 256 177ZM256 208C227.2 208 208 227.2 208 256C208 284.8 227.2 304 256 304C284.8 304 304 284.8 304 256C304 227.2 284.8 208 256 208Z" fill="#050505"/>
+  <path d="M341 117L381 91L355 131L381 171L341 145L301 171L327 131L301 91L341 117Z" fill="url(#orenza-gold)"/>
+</svg>
